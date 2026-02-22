@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">Recipes</string>
+
+    <string name="retry">Retry</string>
+    <string name="error">Error</string>
+    <string name="failed_to_load_categories">Failed to load categories</string>
+    <string name="no_categories">No categories</string>
+    <string name="no_categories_found">No categories found</string>
+    <string name="error_fetching_recipes">Error fetching recipes</string>
+    <string name="no_recipes">No Recipes</string>
+    <string name="no_recipes_found">No recipes found for this category.</string>
+    <string name="unexpected_error">An unexpected error occurred.</string>
+    <string name="watch_video">Watch Video</string>
+    <string name="source">Source</string>
+    <string name="ingredients">Ingredients</string>
+    <string name="instructions">Instructions</string>
+</resources>

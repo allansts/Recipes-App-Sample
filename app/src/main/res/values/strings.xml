@@ -1,0 +1,50 @@
+<resources>
+    <string name="app_name">Recipes</string>
+
+    <string name="retry">Retry</string>
+    <string name="back">Back</string>
+    <string name="home">Home</string>
+    <string name="something_went_wrong">Something went wrong</string>
+    <string name="failed_to_load_categories">Failed to load recipe categories</string>
+    <string name="error_fetching_recipes">Failed to fetch recipes</string>
+    <string name="unexpected_error">An unexpected error occurred.</string>
+    <string name="watch_video">Watch Video</string>
+    <string name="source_label">Source:</string>
+    <string name="no_internet_connection">No internet connection. Please check your network settings and try again.</string>
+    <string name="no_connection">No connection</string>
+
+    <!-- Generic Empty State -->
+    <string name="nothing_here_title">Nothing here</string>
+    <string name="nothing_here_message">We couldn\'t find anything for you. Please try again later.</string>
+    <string name="search_nothing_here_message">We couldn\'t find any recipes matching your search.</string>
+
+    <!-- Home Screen -->
+    <string name="home_welcome_header">What would you like to cook today?</string>
+    <string name="home_featured_title">Featured for you</string>
+    <string name="home_quick_categories">Quick Categories</string>
+    <string name="home_browse_all">Browse All Styles</string>
+
+    <!-- UI Components -->
+    <string name="read_more">Read More</string>
+    <string name="read_less">Read Less</string>
+    <string name="explore">Explore</string>
+    <string name="ingredients">Ingredients</string>
+    <string name="instructions">Instructions</string>
+
+    <!-- Formatting -->
+    <string name="category_area_format">%1$s | %2$s</string>
+
+    <!-- Search -->
+    <string name="search_categories_placeholder">Search categories…</string>
+    <string name="search_meals_placeholder">Search meals…</string>
+    <string name="close_search">Close search</string>
+    <string name="clear_search">Clear search</string>
+    <string name="search">Search</string>
+
+    <!-- Navigation / Titles -->
+    <string name="categories_title">Categories</string>
+    <string name="meals_title">Meals</string>
+    <string name="details_title">Details</string>
+    <string name="recipes_context_title">%1$s Recipes</string>
+    <string name="showing_recipes_count">Showing %1$d recipes</string>
+</resources>
